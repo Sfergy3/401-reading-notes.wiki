@@ -10,3 +10,6 @@
 - a control plane defines, deploys and lifecycles containers by exposing API
 - data planes provide capacity like RAM and storage so that instances can run on a network and connect to a network.
 - Lambda is an example of a function abstraction. The special thing about lambda is that it is an event-driven model. this means you can trigger lambda event in another aws service
+
+## things I want to know more about
+no further questions. 
