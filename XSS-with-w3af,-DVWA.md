@@ -1,0 +1,1 @@
+# XSS with w3af, DVWA
